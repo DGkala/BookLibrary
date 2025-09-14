@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>📚 Book Library</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <h1>📚 Book Library</h1>
+
+  <input type="text" id="title" placeholder="Title">
+  <input type="text" id="author" placeholder="Author">
+  <select id="genre">
+    <option value="">-- Select Genre --</option>
+    <option value="Fantasy">Fantasy</option>
+    <option value="Science Fiction">Science Fiction</option>
+    <option value="Romance">Romance</option>
+    <option value="Thriller">Thriller</option>
+    <option value="Historical">Historical</option>
+    <option value="Biography">Biography</option>
+    <option value="Mystery">Mystery</option>
+    <option value="Drama">Drama</option>
+    <option value="Adventure">Adventure</option>
+    <option value="Self-help">Self-help</option>
+  </select>
+  <button onclick="addBook()">Add Book</button>
+
+  <table id="books-table">
+    <thead>
+      <tr>
+        <th>Title</th><th>Author</th><th>Genre</th><th>Actions</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <script src="main.js"></script>
+</body>
+</html>

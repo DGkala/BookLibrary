@@ -1,0 +1,34 @@
+body {
+  font-family: sans-serif;
+  padding: 30px;
+  background: #f4f4f4;
+}
+
+h1 {
+  color: #333;
+}
+
+input, button {
+  padding: 10px;
+  margin: 5px;
+}
+
+table {
+  margin-top: 20px;
+  border-collapse: collapse;
+  width: 100%;
+}
+
+th, td {
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+tr:nth-child(even) {
+  background: #eee;
+}
+
+select {
+  padding: 10px;
+  margin: 5px;
+}
